@@ -17,7 +17,7 @@
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,docker,azure,opencv,anaconda,cs,dotnet,git,visualstudio,tensorflow,fastapi,vscode,r,bash,cmake,figma,grafana,heroku,linux,md,matlab,npm,powershell,selenium,sketchup,latex" />
+    <img src="https://skillicons.dev/icons?i=python,pytorch,docker,azure,opencv,anaconda,cs,dotnet,git,visualstudio,tensorflow,fastapi,vscode,r,bash,cmake,figma,grafana,heroku,linux,md,matlab,npm,powershell,selenium,sketchup,latex,postman" />
 </div>
 
 <br/>
