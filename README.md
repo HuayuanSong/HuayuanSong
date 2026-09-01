@@ -8,7 +8,7 @@
 
 <div align="center">
  
- 🔭 I’m currently working on [**3Shape Advance**](https://audio.3shape.com/en/software/ai-design-automation), AI design automation used in the hearing industry
+ 🔭 I’m currently working on [**Subsets**](https://www.subsets.com/), AI for subscription growth, engagement & retention.
 
  </div>
 
