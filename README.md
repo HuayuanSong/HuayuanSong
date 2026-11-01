@@ -25,4 +25,9 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HuayuanSong&layout=compact)
 
--; feel free to checkout [Life expectancy in Japan - A global perspective](https://thedingodile.github.io/jekyll/update/2023/05/01/Life_expectancy.html) (:
+-; feel free to checkout:
+[Open Current - European Electricity Explorer](https://huayuansong.github.io/open-current/)
+[Nærmad - AI Recipes from Local Grocery Discounts](https://huayuansong.github.io/naermad/)
+[HaiKool - a Haiku Poem & Image Generator](https://huggingface.co/spaces/huathedev/haikool-haiku-poem-image-generator)
+[Denmark in Motion - Interactive Migration Atlas](https://huayuansong.github.io/denmark-in-motion/)
+[Life expectancy in Japan - A global perspective](https://thedingodile.github.io/jekyll/update/2023/05/01/Life_expectancy.html)
