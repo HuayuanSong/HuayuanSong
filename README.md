@@ -25,9 +25,10 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HuayuanSong&layout=compact)
 
--; feel free to checkout:
+-; feel free to checkout: <br/>
 [Open Current - European Electricity Explorer](https://huayuansong.github.io/open-current/) <br/>
 [Nærmad - AI Recipes from Local Grocery Discounts](https://huayuansong.github.io/naermad/) <br/>
 [HaiKool - a Haiku Poem & Image Generator](https://huggingface.co/spaces/huathedev/haikool-haiku-poem-image-generator) <br/>
 [Denmark in Motion - Interactive Migration Atlas](https://huayuansong.github.io/denmark-in-motion/) <br/>
 [Life expectancy in Japan - A global perspective](https://thedingodile.github.io/jekyll/update/2023/05/01/Life_expectancy.html) <br/>
+(:
