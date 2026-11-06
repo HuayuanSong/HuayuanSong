@@ -31,4 +31,5 @@
 [HaiKool - a Haiku Poem & Image Generator](https://huggingface.co/spaces/huathedev/haikool-haiku-poem-image-generator) <br/>
 [Denmark in Motion - Interactive Migration Atlas](https://huayuansong.github.io/denmark-in-motion/) <br/>
 [Life expectancy in Japan - A global perspective](https://thedingodile.github.io/jekyll/update/2023/05/01/Life_expectancy.html) <br/>
+[Fjord - Interactive Salmon Population Modelling](https://huayuansong.github.io/fjord-salmon-lab/) <br/>
 (:
