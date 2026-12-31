@@ -12,6 +12,10 @@
 
  </div>
 
+<p align="center"><strong>My machine learning portfolio</strong> · 1:20</p>
+
+https://github.com/user-attachments/assets/595a0cfd-fbc0-4402-a034-ff9a724ddd6b
+
  <hr/>
  
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
